@@ -63,15 +63,16 @@ TARGET_FS_CONFIG_GEN := $(COMMON_PATH)/config.fs
 
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
-    hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
+    hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml \
+    $(COMMON_PATH)/vintf/xiaomi_sm8350_framework_compatibility_matrix.xml
 
 DEVICE_MANIFEST_FILE += \
-    $(COMMON_PATH)/hidl/manifest_lahaina.xml \
-    $(COMMON_PATH)/hidl/manifest_xiaomi.xml
+    $(COMMON_PATH)/vintf/manifest_lahaina.xml \
+    $(COMMON_PATH)/vintf/manifest_xiaomi.xml
 
 ifeq ($(TARGET_HAS_UDFPS),true)
 DEVICE_MANIFEST_FILE += \
-    $(COMMON_PATH)/hidl/manifest_udfps.xml
+    $(COMMON_PATH)/vintf/manifest_udfps.xml
 endif
 
 # Kernel
