@@ -44,6 +44,9 @@ TARGET_COMMON_QTI_COMPONENTS := \
 # API
 PRODUCT_SHIPPING_API_LEVEL := 30
 
+# VINTF
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
 # Audio
 PRODUCT_PACKAGES += \
     android.hardware.audio.sounddose-vendor-impl \

@@ -1,5 +1,10 @@
 [
   {
+    "repository": "kernel_xiaomi_sm8350",
+    "target_path": "kernel/xiaomi/sm8350",
+    "revision": "calcite"
+  },
+  {
     "repository": "android_hardware_xiaomi",
     "target_path": "hardware/xiaomi"
   }
